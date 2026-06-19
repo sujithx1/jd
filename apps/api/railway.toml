@@ -1,0 +1,6 @@
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+startCommand = "bun run start"
+restartPolicyType = "ON_FAILURE"

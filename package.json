@@ -1,0 +1,29 @@
+{
+  "name": "jd",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "db:generate": "npm run db:generate -w @jd/db",
+    "db:migrate": "npm run db:migrate -w @jd/db",
+    "db:push": "npm run db:push -w @jd/db",
+    "db:seed": "npm run db:seed -w @jd/db",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "npm@10.9.0"
+}
